@@ -71,3 +71,7 @@ Wi-Fi Direct 在 Android 7.0–9 使用依賴韌體的舊版路徑，無法驗�
 專案基於 [xcertplay](https://github.com/shilapi/xcertplay)（GPL-3.0）。散布修改版本時請保留[第三方聲明與授權](docs/THIRD_PARTY_NOTICES.md)。CarPlay 與其圖示屬於 Apple Inc.；專案不代表 Apple 或比亞迪的認可。
 
 一般原始碼／CI 建置預設不包含執行時認證素材；獨立連線測試需要外部素材。Git 與公開原始碼壓縮檔排除認證私密金鑰、Android 簽章金鑰及本機設定；將認證素材打包進 APK 後，接收者仍可擷取。詳見[建置指南](docs/BUILD.zh-TW.md)。
+
+MyLink 和 MyLife 是 OpenXPlay 自己的連線方式，只有部分功能恰好能搭配部分車機內建的 CarLink、CarLife 互聯功能使用，屬於部分相容，並非完整支援，效果也遠不及 Android 手機上的原生支援。OpenXPlay 是獨立專案，與這些功能的廠商和組織沒有任何關聯，也未獲得其認可或認證。CarLink、CarLife 等名稱歸各自權利人所有。
+
+商標聲明：Apple、iPhone、CarPlay、AirPlay、Siri、TestFlight、Apple Music、Bonjour、Mac、Safari 和 Xcode 是 Apple Inc. 在美國及其他國家和地區註冊的商標。App Store 是 Apple Inc. 的註冊服務商標。iOS 是 Cisco 的商標或註冊商標。Android 和 Google 是 Google LLC 的商標。CarLink、CarLife、特斯拉（Tesla）、DLNA、Bluetooth、Wi-Fi、微信、微信支付、Telegram、網易雲音樂、高德地圖、蔚來、零跑、本田、榮威、小鵬、名爵、長城汽車、吉利、馬自達、極氪，以及文中提及的其他汽車品牌、車型名稱、App 名稱和第三方標識，均為各自權利人的商標或註冊商標。OpenXPlay 是獨立專案，與上述公司和組織沒有任何關聯，也未獲得其認可、贊助或認證；文中提及這些名稱僅用於說明相容性。
